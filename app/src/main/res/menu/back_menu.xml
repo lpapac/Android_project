@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:icon="@drawable/home"
+        android:title="@string/back_home"
+        app:showAsAction="ifRoom">
+        <menu>
+            <item
+                android:id="@+id/open_home"
+                android:title="@string/back_home"
+                app:showAsAction="withText" />
+        </menu>
+    </item>
+</menu>

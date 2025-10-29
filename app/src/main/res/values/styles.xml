@@ -1,0 +1,43 @@
+<resources>
+    <style name="Widget.PapacProjekt.AppWidget.Container" parent="android:Widget">
+        <item name="android:id">@android:id/background</item>
+        <item name="android:background">?android:attr/colorBackground</item>
+    </style>
+
+    <style name="Widget.PapacProjekt.AppWidget.InnerView" parent="android:Widget">
+        <item name="android:background">?android:attr/colorBackground</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+    
+    <style name="unosBtnStyle">
+        <item name="android:layout_gravity">center</item>
+        <item name="fontFamily">@font/paskowy</item>
+        <item name="android:textSize">60sp</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:background">@color/white</item>
+        <item name="android:paddingBottom">15dp</item>
+        <item name="android:layout_marginTop">20dp</item>
+    </style>
+
+    <style name="calcFont">
+        <item name="fontFamily">@font/slabo13px_regular</item>
+    </style>
+    <style name="mainFont">
+        <item name="fontFamily">@font/coolvetica</item>
+    </style>
+
+    <style name="naslov" parent="calcFont">
+        <item name="android:layout_marginTop">30dp</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="color">@color/black</item>
+    </style>
+
+    <style name="podnaslov" parent="calcFont">
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:textSize">25sp</item>
+        <item name="android:textAlignment">center</item>
+    </style>
+</resources>

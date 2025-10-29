@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Štedilica</string>
+    <string name="hrana">Hrana</string>
+    <string name="auto">Auto</string>
+    <string name="ciscenje">Čišćenje</string>
+    <string name="rezije">Režije</string>
+    <string name="zabava">Zabava</string>
+    <string name="ostalo">Ostalo</string>
+    <string name="ukupno">Ukupno. . . . . . . . . . .  €</string>
+    <string name="ukupno_land">Ukupno. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  €</string>
+    <string name="currency">EUR</string>
+    <string name="unesiBtn">UNESI CIJENU</string>
+    <string name="kategorija">Odaberi kategoriju</string>
+    <string name="podkategorija">Odaberi podkategoriju</string>
+    <string name="objekt">Objekt</string>
+    <string name="menu_expand">Menu expand</string>
+    <string name="statistic_menu">Otvori graf trošnje</string>
+    <string name="idi_nazad">Idi nazad</string>
+    <string name="back_home">Idi nazad na home</string>
+    <string name="sve">Sve</string>
+
+    <string name="pek_pr">Pekarski proizvodi</string>
+    <string name="meso">Meso</string>
+    <string name="slatk">Slatkiši</string>
+    <string name="tjest">Tjestenina</string>
+    <string name="voce">Voće</string>
+    <string name="povrce">Povrće</string>
+
+    <string name="regis">Registracija</string>
+    <string name="tehnic">Tehnički pregled</string>
+    <string name="popravak">Popravak</string>
+    <string name="gorivo">Gorivo</string>
+
+    <string name="detr">Deterdženti</string>
+    <string name="wc">Sredstva za WC</string>
+    <string name="sredstva">Sredstva za čišćenje površina</string>
+    <string name="usis">Sve za usisavač</string>
+    <string name="rublje">Pranje rublja</string>
+
+    <string name="voda">Voda</string>
+    <string name="plin">Plin</string>
+    <string name="struja">Struja</string>
+    <string name="stan">Stanarina</string>
+    <string name="intitv">Internet i TV</string>
+
+    <string name="koncerti">Koncerti</string>
+    <string name="kino">Kino</string>
+    <string name="klub">Klubovi</string>
+    <string name="restac">Restorani</string>
+    <string name="koktel">Kokteli</string>
+    <string name="bar">Barovi</string>
+
+    <string name="ne_valja">Kategorija ne valja</string>
+
+</resources>
